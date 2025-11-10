@@ -1,2 +1,1 @@
-# jobs
-ByteOne Group Tech Jobs
+# ByteOne Group Jobs
